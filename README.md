@@ -1,4 +1,7 @@
 # Oracle DBA Register 
+
+> **Actualización DBA 2027:** Este README es el registro histórico original. Consulta el [índice homologado de 29 capítulos](INDICE_DBA_2027.md) y el [manual operativo actualizado](https://ajimenezrosa.github.io/oracle/index.html). Usa los comandos antiguos solo como antecedente y confirma versión, permisos y vigencia antes de ejecutarlos.
+
 ## Alejandro Jimenez   
 # 
 ![logo oracle](https://cdn.ttgtmedia.com/visuals/German/article/Oracle-Open-World-Hero.jpg
